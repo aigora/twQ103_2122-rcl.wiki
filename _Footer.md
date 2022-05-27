@@ -14,6 +14,11 @@ MENU DE OPCIONES:
 3.Comenzar el juego.
 ![WhatsApp Image 2022-05-27 at 9 00 57 PM](https://user-images.githubusercontent.com/101094610/170779617-fa0cf496-3320-4a62-9846-9f5ad471df80.jpeg)
 
+DIAGRAMA DE FLUJO
+![image](https://user-images.githubusercontent.com/101094610/170780729-f3f062fa-4550-479c-b006-9f3d13910777.png)
+
+
+
 4.Salir del juego.
 ![WhatsApp Image 2022-05-27 at 9 21 49 PM](https://user-images.githubusercontent.com/101094610/170779401-c3c20812-dbfa-4f0a-9962-eadcbdcb60fc.jpeg)
 
