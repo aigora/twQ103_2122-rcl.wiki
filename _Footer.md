@@ -7,11 +7,14 @@ Nuestro proyecto consiste en superar una yinkana prueba a prueba, debido al cinc
 MENU DE OPCIONES:
 1.Registrarse.
 2.Inicar Sesión.
-3.Comenzar el juego.
-4.Salir del juego.
-
-![WhatsApp Image 2022-05-27 at 9 21 49 PM](https://user-images.githubusercontent.com/101094610/170779401-c3c20812-dbfa-4f0a-9962-eadcbdcb60fc.jpeg)
 ![WhatsApp Image 2022-05-27 at 9 00 57 PM](https://user-images.githubusercontent.com/101094610/170779429-10d99c73-815e-496c-a9ce-c6a4013e5d24.jpeg)
-![WhatsApp Image 2022-05-27 at 9 00 57 PM](https://user-images.githubusercontent.com/101094610/170779441-7e1f37bb-c8ad-4fa0-ab2b-fc8d98609e94.jpeg)
+
+3.Comenzar el juego.
+![WhatsApp Image 2022-05-27 at 9 00 57 PM](https://user-images.githubusercontent.com/101094610/170779617-fa0cf496-3320-4a62-9846-9f5ad471df80.jpeg)
+
+4.Salir del juego.
+![WhatsApp Image 2022-05-27 at 9 21 49 PM](https://user-images.githubusercontent.com/101094610/170779401-c3c20812-dbfa-4f0a-9962-eadcbdcb60fc.jpeg)
+
+
 
 
