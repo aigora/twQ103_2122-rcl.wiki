@@ -5,6 +5,7 @@ Nuestro proyecto consiste en superar una yinkana prueba a prueba, debido al cinc
 
 
 MENU DE OPCIONES:
+
 1.Registrarse.
 
 2.Inicar Sesión.
